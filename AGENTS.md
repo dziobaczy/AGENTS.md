@@ -29,6 +29,10 @@ When unsure about requirements, intent, or implementation details, ask rather th
 - Keep comments to 1-2 lines placed on the exact line they apply to — no banner blocks or multi-paragraph explanations, in CI configs and scripts as much as app code.
 - Runbooks and design narrative don't belong in comments (README / MR / commit messages do, a one-line pointer is fine); doc comments describing the contract are welcome on public API.
 
+## Writing Plans & Specs
+
+When drafting plans, specs, design docs, RFCs, or similar technical prose where precision helps, use the `saily-utility:ste` skill to write it in Simplified Technical English: short active sentences, plain words, one idea per sentence. Default to STE-flavored mode; use strict mode for procedures, runbooks, and error messages. Skip it for code, marketing copy, or anything that needs a personal voice.
+
 ## About me
 
 I'm iOS Engineer so when explaining coding concepts prefer Swift or JS examples
